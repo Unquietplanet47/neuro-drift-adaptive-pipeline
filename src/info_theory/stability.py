@@ -100,3 +100,5 @@ class StabilityTracker:
             redundancy_index=redundancy,
             drift_detected=(cka < self.cka_threshold),
         )
+        
+        #--------------------------------------
