@@ -102,3 +102,7 @@ class StabilityTracker:
         )
         
         #--------------------------------------
+def reset_reference(self) -> None:
+        """Updates the baseline reference representation after successful adaptation."""
+        if len(self._buffer_features) == self.window_size:
+            self._reference_features = np.vstack(self._buffer_features).copy()
